@@ -13,7 +13,11 @@ interface FireworkLibraryProps {
   onSelectPreset: (preset: FireworkPreset) => void;
   onCreateCustomPreset: (preset: FireworkPreset) => void;
   onUpdateMixer: (next: AudioMixerSettings) => void;
-  onUploadSoundAsset: (file: File, category: 'launch' | 'explosion' | 'crackling') => Promise<void>;
+  // onUploadSoundAsset: (file: File, category: 'launch' | 'explosion' | 'crackling') => Promise<void>;
+  onUploadSoundAsset: (
+    file: File,
+    category: 'launch' | 'explosion' | 'crackling'
+  ) => Promise<SoundAsset>;
 }
 
 const SHAPES: FireworkShape[] = [
